@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.listadecompras;
+package com.mycompany.listadecompra;
 
 /**
  *
@@ -12,7 +12,7 @@ package com.mycompany.listadecompras;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class ListaDeCompras {
+public class ListaDeCompra {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         ArrayList<String> lista = new ArrayList<String>();
